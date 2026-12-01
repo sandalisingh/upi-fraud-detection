@@ -1,4 +1,6 @@
 # UPI Fraud Detection
+Research paper published in Springer: https://link.springer.com/chapter/10.1007/978-3-032-30438-4_17 
+
 ![alt text](image.png)
 ![alt text](image-1.png)
 
